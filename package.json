@@ -1,6 +1,6 @@
 {
   "name": "tapbuild",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A link on every pull request that installs your React Native or Expo app on an Android phone. Runs in your own GitHub Actions, no Expo account needed.",
   "keywords": [
     "react-native",
