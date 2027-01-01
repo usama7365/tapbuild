@@ -23,6 +23,10 @@ Works with Expo (with or without an `android` folder) and plain React Native, wi
 The versions of yarn, pnpm and bun come from `packageManager` in your `package.json`.
 You do not need Android Studio or the Android SDK on your computer.
 
+Its build was tried, without changes to their code, on [BlueWallet](https://github.com/BlueWallet/BlueWallet) (React Native,
+npm), [Obytes' template](https://github.com/obytes/react-native-template-obytes) (Expo, bun) and
+[Joplin](https://github.com/laurent22/joplin) (monorepo, yarn) in January 2027. Their makers have nothing to do with TapBuild.
+
 **The files must be on your main branch first.** GitHub only runs the comment workflow from there, so the pull
 request that adds them gets a build but no comment.
 
