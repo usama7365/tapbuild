@@ -1,0 +1,99 @@
+# TapBuild
+
+**Every pull request of your React Native or Expo app gets a link that installs it on an Android phone.**
+
+![The comment that TapBuild writes on a pull request](docs/comment.png)
+
+It builds in your own GitHub Actions. There is no server, no Expo account, and nothing to pay us for.
+
+## Setup
+
+In your project folder, on Windows, macOS or Linux:
+
+```text
+$ npx tapbuild init
+Found     Expo app "acme", com.acme.app, npm
+Created   .github/workflows/tapbuild.yml
+Created   .github/workflows/tapbuild-comment.yml
+
+Commit both files to your main branch. The next pull request gets a build.
+```
+
+Works with Expo (with or without an `android` folder) and plain React Native, with npm, yarn, pnpm and bun.
+You do not need Android Studio or the Android SDK on your computer.
+
+**The files must be on your main branch first.** GitHub only runs the comment workflow from there, so the pull
+request that adds them gets a build but no comment.
+
+**App in a subfolder?** `npx tapbuild init --path apps/mobile`
+
+**Something not working?** `npx tapbuild doctor`
+
+## What you get
+
+- **An APK that installs with one tap.** It contains the JavaScript, so it runs without a development server.
+- **One comment per pull request**, updated with each commit. It has the link, a QR code, the size compared with
+  your main branch, and what Google Play would refuse, found by [willitship](https://github.com/usama7365/willitship).
+- **The reason when a build fails**: the lines with the error, not 1,000 lines of Gradle output.
+- **Updates in place.** All previews have the same key, so a new one installs over the last one.
+
+## Settings
+
+They are in `.github/workflows/tapbuild.yml`. There is no other configuration file.
+
+```yaml
+- uses: usama7365/tapbuild@v1
+  with:
+    path: apps/mobile        # folder of the app
+    variant: stagingRelease  # if you have product flavors. Default: release
+    node-version: 22         # default: 24
+    java-version: 21         # default: 17
+    architecture: x86_64     # for an emulator. Default: arm64-v8a, for phones
+```
+
+## Is it safe?
+
+The build runs code from pull requests, so it gets nothing worth stealing: it can only read the repository, and no
+secrets are passed to it. A second workflow writes the comment. It never checks out or runs code from the pull
+request, and treats everything the build left behind as untrusted text. This is the split that
+[GitHub recommends](https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/).
+
+If a pull request comes from a fork, the comment says so. Look at the code before you install such an app.
+
+Previews are signed with your project's debug key, or with a
+[public test key](keys/preview.p12) if there is none. They are for testing and cannot be published.
+
+## What it costs
+
+GitHub Actions is free for public repositories. Private ones have free minutes each month, and after that Linux costs
+$0.006 a minute (January 2027).
+
+Expo's sample app took 11 to 13 minutes the first time and 6 minutes with a filled cache. Your main branch fills the
+cache, which takes about 1.5 GB of the 10 GB that GitHub gives each repository.
+
+## Good to know
+
+- **You must be signed in to GitHub on the phone** to open the link. For a private repository, you also need access to it.
+- Android asks you to allow installs from your browser the first time. Play Protect may show a warning.
+- **A preview does not install next to the version from Google Play.** It has the same app id but another key, so
+  remove the store version first.
+- Apps that need a secret to build cannot be previewed.
+- The link works for 7 days.
+- GitHub builds your pull request merged into the main branch. If there are conflicts, there is no build.
+
+## Or use something else
+
+| | Builds on | Link on pull requests | iOS | Uploads to stores |
+| --- | --- | --- | --- | --- |
+| **TapBuild** | your GitHub Actions | yes | no | not yet |
+| [EAS](https://expo.dev/eas) | Expo's servers | yes, with a [workflow job](https://docs.expo.dev/eas/workflows/pre-packaged-jobs/) | yes | yes |
+| [ShipDeck](https://github.com/Khalidabdi1/ShipDeck), [leas](https://github.com/adjah-l/leas) | your computer or GitHub Actions | not in their README (January 2027) | yes | yes |
+
+The others do far more. TapBuild is for when you want this one thing, in your own repository.
+
+Next: signed release builds, then uploads to Google Play.
+[Tell me what you need](https://github.com/usama7365/tapbuild/issues).
+
+## License
+
+MIT
