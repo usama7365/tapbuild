@@ -6,6 +6,10 @@
 
 It builds in your own GitHub Actions. There is no server, no Expo account, and nothing to pay us for.
 
+**See it live** in [tapbuild-example](https://github.com/usama7365/tapbuild-example), an Expo app that uses TapBuild:
+[a build that works](https://github.com/usama7365/tapbuild-example/pull/1) and
+[a build that fails](https://github.com/usama7365/tapbuild-example/pull/2).
+
 ## Setup
 
 In your project folder, on Windows, macOS or Linux:
