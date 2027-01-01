@@ -114,3 +114,33 @@ test('the comment action runs no code from the pull request', () => {
   const text = readFileSync(new URL('../comment/action.yml', import.meta.url), 'utf8');
   assert.doesNotMatch(text, /checkout|npm |npx /);
 });
+
+test('GitHub refusing a detail does not cost the comment', async () => {
+  const gone = () => { throw new Error('GitHub answered 410'); };
+  const withErrors = (world, paths) => {
+    const { api } = world;
+    world.api = (method, path, body) => (paths.includes(path) ? gone() : api(method, path, body));
+    return world;
+  };
+  for (const path of ['/actions/artifacts/51/zip', '/actions/artifacts/71/zip', '/actions/workflows/3/runs?branch=main&event=push&status=success&per_page=1']) {
+    const world = withErrors(setup(), [path]);
+    assert.equal(await run(world), 'created', path);
+    assert.ok(world.written[0].text.includes('artifacts/70'), path);
+  }
+  const failed = withErrors(setup({ run: { conclusion: 'failure' } }), ['/actions/jobs/91/logs']);
+  assert.equal(await run(failed), 'created');
+  assert.match(failed.written[0].text, /failed[\s\S]*The whole log/);
+});
+
+test('an expired report is not downloaded', async () => {
+  const world = setup({ answers: { 'GET /actions/runs/5/artifacts?per_page=100': { artifacts: [{ id: 999, name: 'tapbuild-report.json', size_in_bytes: 9, expired: true }] } } });
+  await run(world);
+  assert.match(world.written[0].text, /35\.0 MB$/m);
+});
+
+test('one branch with two pull requests', async () => {
+  const pulls = [{ number: 11, head: { sha: SHA } }, { number: 12, head: { sha: SHA } }];
+  const world = setup({ pulls, run: { pull_requests: [{ number: 12 }] } });
+  await run(world);
+  assert.equal(world.written[0].path, '/issues/12/comments');
+});

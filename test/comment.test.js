@@ -62,3 +62,15 @@ test('never longer than GitHub accepts', () => {
   assert.ok(text.length <= 60000);
   assert.equal(text.match(/```/g).length, 2);
 });
+
+test('says nothing about Google Play if it was not checked', () => {
+  assert.doesNotMatch(render({ ...OK, report: report({ findings: null }) }), /Google Play/);
+});
+
+test('uses the name of the default branch', () => {
+  assert.match(render({ ...OK, baseSize: 36000000, baseName: 'develop' }), /less than develop/);
+});
+
+test('no references to issues', () => {
+  assert.match(escape('see GH-12'), /^`/);
+});

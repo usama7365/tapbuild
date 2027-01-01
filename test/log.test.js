@@ -43,3 +43,17 @@ test('clean, short, and still masked', () => {
   }
   assert.deepEqual(errorLines(''), []);
 });
+
+test('yarn groups its own output, its error is found anyway', () => {
+  const log = stamp(['##[endgroup]', '##[group]TapBuild: Install packages', '➤ YN0000: · Yarn 4.19.0', '##[group]Resolution step', '##[endgroup]',
+    '##[group]Post-resolution validation', '➤ YN0028: │ The lockfile would have been modified by this install, which is explicitly forbidden.', '##[endgroup]',
+    '➤ YN0000: · Failed with errors in 0s 42ms', '##[error]Process completed with exit code 1.']);
+  assert.match(errorLines(log)[0], /YN0028.*lockfile would have been modified/);
+});
+
+test('a hostile log takes no time', () => {
+  const log = stamp(Array.from({ length: 60000 }, () => `${' '.repeat(150)}${'YN0000: '.repeat(18)}`));
+  const start = performance.now();
+  errorLines(log);
+  assert.ok(performance.now() - start < 4000, `${performance.now() - start} ms`);
+});

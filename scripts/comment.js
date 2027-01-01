@@ -7,7 +7,17 @@ import { MARKER, render } from '../lib/comment.js';
 import { errorLines } from '../lib/log.js';
 import { readReport } from '../lib/report.js';
 
-const newest = (artifacts, test) => artifacts.filter(({ name }) => test(name)).sort((a, b) => b.id - a.id)[0];
+/** A detail that GitHub does not give us is left out. The comment is written anyway. */
+async function optional(read) {
+  try {
+    return await read();
+  } catch (error) {
+    console.log(error.message);
+    return null;
+  }
+}
+
+const newest = (artifacts, test) => artifacts.filter(({ name, expired }) => !expired && test(name)).sort((a, b) => b.id - a.id)[0];
 
 async function artifactsOf(api, runId) {
   return (await api('GET', `/actions/runs/${runId}/artifacts?per_page=100`)).artifacts;
@@ -43,7 +53,9 @@ export async function run({ event, api, qr }) {
   // For a fork, GitHub leaves `pull_requests` empty, so the pull request is found by its branch. If the
   // commits differ, a newer build is on its way.
   const pulls = await api('GET', `/pulls?state=open&head=${encodeURIComponent(`${source.owner.login}:${build.head_branch}`)}`);
-  const pull = pulls.find(({ head }) => head.sha === build.head_sha);
+  // One branch can have several pull requests. Within a repository, GitHub says which one was built.
+  const built = build.pull_requests ?? [];
+  const pull = pulls.find(({ number, head }) => head.sha === build.head_sha && (!built.length || built.some((one) => one.number === number)));
   if (!pull) return 'skipped';
 
   const state = {
@@ -56,14 +68,17 @@ export async function run({ event, api, qr }) {
   const apk = newest(artifacts, (name) => name === `app-${build.head_sha.slice(0, 7)}.apk`);
   if (apk) {
     state.apkUrl = `${build.html_url}/artifacts/${apk.id}`;
-    state.report = await reportFrom(api, artifacts);
-    state.baseSize = state.report && await sizeOnMain(api, event);
+    state.report = await optional(() => reportFrom(api, artifacts));
+    state.baseSize = state.report && await optional(() => sizeOnMain(api, event));
+    state.baseName = event.repository.default_branch;
     state.qr = qr(state.apkUrl);
   } else {
-    const { jobs } = await api('GET', `/actions/runs/${build.id}/jobs?per_page=100`);
-    const failed = jobs.find(({ conclusion }) => ['failure', 'timed_out'].includes(conclusion));
-    // GitHub's log and not a file from the build: GitHub has already replaced secrets in it.
-    state.errorLines = failed ? errorLines(await api('GET', `/actions/jobs/${failed.id}/logs`)) : [];
+    state.errorLines = await optional(async () => {
+      const { jobs } = await api('GET', `/actions/runs/${build.id}/jobs?per_page=100`);
+      const failed = jobs.find(({ conclusion }) => ['failure', 'timed_out'].includes(conclusion));
+      // GitHub's log and not a file from the build: GitHub has already replaced secrets in it.
+      return failed ? errorLines(await api('GET', `/actions/jobs/${failed.id}/logs`)) : [];
+    }) ?? [];
   }
 
   const own = await ownComment(api, pull.number);

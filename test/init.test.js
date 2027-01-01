@@ -97,8 +97,22 @@ test('doctor', (t) => {
   assert.match(problems(), /does not wait for/);
   writeFileSync(join(folder, COMMENT), read(folder, COMMENT).replace('["Other"]', '\n      - Lint\n      - TapBuild'));
   assert.equal(doctor(folder, {}).ok, true, problems());
+  writeFileSync(join(folder, COMMENT), read(folder, COMMENT).replaceAll('\n', '\r\n'));
+  assert.equal(doctor(folder, {}).ok, true, 'Windows line endings');
   rmSync(join(folder, 'package-lock.json'));
   assert.match(problems(), /lockfile/);
+});
+
+test('doctor finds the subfolder that init wrote down', (t) => {
+  const folder = folderWith(t, { 'pnpm-lock.yaml': '', 'package.json': { name: 'top' }, 'apps/my app/package.json': EXPO });
+  init(folder, { path: 'apps/my app' });
+  assert.doesNotMatch(doctor(folder, {}).lines.join('\n'), /subfolder/);
+});
+
+test('the comment job is short, and one at a time for each branch', () => {
+  const comment = workflows({ path: '.', branch: 'main' })[COMMENT];
+  assert.match(comment, /timeout-minutes: 5/);
+  assert.match(comment, /concurrency:\n  group: .*head_repository\.full_name.*head_branch/);
 });
 
 test('errors are one sentence', (t) => {

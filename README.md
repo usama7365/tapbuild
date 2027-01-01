@@ -20,6 +20,7 @@ Commit both files to your main branch. The next pull request gets a build.
 ```
 
 Works with Expo (with or without an `android` folder) and plain React Native, with npm, yarn, pnpm and bun.
+The versions of yarn, pnpm and bun come from `packageManager` in your `package.json`.
 You do not need Android Studio or the Android SDK on your computer.
 
 **The files must be on your main branch first.** GitHub only runs the comment workflow from there, so the pull
@@ -36,6 +37,7 @@ request that adds them gets a build but no comment.
   your main branch, and what Google Play would refuse, found by [willitship](https://github.com/usama7365/willitship).
 - **The reason when a build fails**: the lines with the error, not 1,000 lines of Gradle output.
 - **Updates in place.** All previews have the same key, so a new one installs over the last one.
+  Only if it has a lower `versionCode`, for example from an older branch, remove the last one first.
 
 ## Settings
 

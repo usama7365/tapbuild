@@ -32,3 +32,9 @@ test('findings about the preview itself are left out', () => {
     finding('package-name', 'refused'), finding('target-sdk', 'refused'), finding('target-sdk', 'soon'), finding('vpn', 'declare')] }];
   assert.deepEqual(previewFindings(json), [{ level: 'refused', title: 'target-sdk' }, { level: 'soon', title: 'target-sdk' }]);
 });
+
+test('not checked is not the same as no problems', () => {
+  const report = readReport(JSON.stringify(makeReport({ ...GOOD, findings: null })));
+  assert.equal(report.findings, null);
+  assert.equal(previewFindings(null), null);
+});
