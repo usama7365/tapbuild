@@ -19,6 +19,22 @@ const INSTALL = {
   bun: ['install', '--frozen-lockfile'],
 };
 
+// The newest pnpm that reads a lockfile without asking for changes in the project.
+const PNPM = { 5: 7, 6: 8, 9: 10 };
+
+/** How to get the package manager, in the version that the project asks for. */
+export function prepare({ manager, root }, { pinned, lockfileVersion, hasCorepack }) {
+  const global = (name) => ({ title: `Get ${name}`, cwd: root, file: 'npm', args: ['install', '--global', name] });
+  if (manager === 'npm') return [];
+  if (manager === 'bun') return [global(/^bun@[\w.-]+/.exec(pinned)?.[0] ?? 'bun')];
+  if (manager === 'pnpm' && !pinned) {
+    const version = PNPM[parseInt(lockfileVersion, 10)];
+    return [global(version ? `pnpm@${version}` : 'pnpm')];
+  }
+  const enable = { title: `Get ${manager}`, cwd: root, file: 'corepack', args: ['enable'] };
+  return hasCorepack ? [enable] : [global('corepack'), enable];
+}
+
 /** What to run, in order. Arguments never pass through a shell, so spaces need no care. */
 export function commands(project, { variant, architecture, keystore, yarn1 }) {
   const { kind, manager, root, app, hasAndroid } = project;
@@ -55,10 +71,9 @@ export function findApk(outputs, architecture) {
 }
 
 function run({ title, cwd, file, args }) {
-  console.log(`::group::${title}`);
+  console.log(`::group::TapBuild: ${title}`);
   const { status, error } = spawnSync(file, args, { cwd, stdio: 'inherit', env: { ...process.env, CI: '1', COREPACK_ENABLE_DOWNLOAD_PROMPT: '0' } });
   if (error) throw new Error(`${file} could not be started: ${error.message}`);
-  // The group stays open after an error: the comment shows what comes after the last closed one.
   if (status !== 0) throw Object.assign(new Error(`"${title}" failed.`), { explained: true });
   console.log('::endgroup::');
 }
@@ -79,7 +94,7 @@ function checkApk(apk) {
     return { app: json[0].app, findings: previewFindings(json) };
   } catch {
     console.log('willitship could not check this APK.');
-    return { app: null, findings: [] };
+    return { app: null, findings: null };
   }
 }
 
@@ -87,10 +102,13 @@ function main() {
   const { INPUT_PATH, INPUT_VARIANT, INPUT_ARCHITECTURE, BUILD_SHA, RUNNER_TEMP, GITHUB_OUTPUT } = process.env;
   const project = detect(INPUT_PATH);
   console.log(`${project.name}: ${project.kind}, ${project.manager}, app in ${relative(project.root, project.app) || '.'}`);
-  const yarnLock = join(project.root, 'yarn.lock');
-  const yarn1 = project.manager === 'yarn' && readFileSync(yarnLock, 'utf8').includes('# yarn lockfile v1');
-  if (['yarn', 'pnpm'].includes(project.manager)) run({ title: `Prepare ${project.manager}`, cwd: project.root, file: 'corepack', args: ['enable'] });
-  if (project.manager === 'bun') run({ title: 'Prepare bun', cwd: RUNNER_TEMP, file: 'npm', args: ['install', '--global', 'bun'] });
+  const read = (name) => (existsSync(join(project.root, name)) ? readFileSync(join(project.root, name), 'utf8') : '');
+  const yarn1 = project.manager === 'yarn' && read('yarn.lock').includes('# yarn lockfile v1');
+  prepare(project, {
+    pinned: JSON.parse(read('package.json') || '{}').packageManager,
+    lockfileVersion: project.manager === 'pnpm' ? /^lockfileVersion: '?([\d.]+)/m.exec(read('pnpm-lock.yaml'))?.[1] : undefined,
+    hasCorepack: spawnSync('corepack', ['--version']).status === 0,
+  }).forEach(run);
 
   const options = { variant: INPUT_VARIANT, architecture: INPUT_ARCHITECTURE, yarn1 };
   const steps = commands(project, { ...options, keystore: '' }).length;
@@ -99,6 +117,7 @@ function main() {
     run(commands(project, { ...options, keystore: previewKey(project.app) })[index]);
   }
 
+  console.log('::group::TapBuild: Check the APK');
   const built = findApk(join(project.app, 'android', 'app', 'build', 'outputs', 'apk'), INPUT_ARCHITECTURE);
   const out = join(RUNNER_TEMP, 'tapbuild');
   mkdirSync(out, { recursive: true });
@@ -110,6 +129,7 @@ function main() {
     appId: app?.id ?? project.appId ?? 'unknown', versionName: String(app?.version ?? ''), sizeBytes: statSync(apk).size, findings,
   })));
   console.log(readFileSync(report, 'utf8'));
+  console.log('::endgroup::');
   appendFileSync(GITHUB_OUTPUT, `apk=${apk}\nreport=${report}\n`);
 }
 

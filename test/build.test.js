@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
-import { commands, findApk } from '../scripts/build.js';
+import { commands, findApk, prepare } from '../scripts/build.js';
 
 const EXPO = { kind: 'expo', manager: 'npm', root: '/w', app: '/w/apps/my app', hasAndroid: false, appId: null, name: 'x' };
 const OPTIONS = { variant: 'release', architecture: 'arm64-v8a', keystore: '/w/apps/my app/debug.keystore', yarn1: false };
@@ -64,4 +64,17 @@ test('finds the APK', (t) => {
   put('prod/release/app-prod-release.apk');
   put('staging/release/app-staging-release.apk');
   assert.throws(() => findApk(folder, 'arm64-v8a'), /app-prod-release\.apk.*app-staging-release\.apk.*variant/s);
+});
+
+test('gets the package manager in the right version', () => {
+  const shownAs = (manager, pinned, lockfileVersion, hasCorepack = true) => prepare({ ...EXPO, manager }, { pinned, lockfileVersion, hasCorepack }).map(({ file, args }) => [file, ...args].join(' '));
+  assert.deepEqual(shownAs('npm'), []);
+  assert.deepEqual(shownAs('pnpm', 'pnpm@10.12.1+sha512.abc', '9.0'), ['corepack enable']);
+  assert.deepEqual(shownAs('pnpm', undefined, '9.0'), ['npm install --global pnpm@10']);
+  assert.deepEqual(shownAs('pnpm', undefined, '6.0'), ['npm install --global pnpm@8']);
+  assert.deepEqual(shownAs('yarn', undefined, undefined), ['corepack enable']);
+  // Node.js 25 and newer have no corepack.
+  assert.deepEqual(shownAs('yarn', 'yarn@4.9.0', undefined, false), ['npm install --global corepack', 'corepack enable']);
+  assert.deepEqual(shownAs('bun', 'bun@1.3.14'), ['npm install --global bun@1.3.14']);
+  assert.deepEqual(shownAs('bun'), ['npm install --global bun']);
 });
