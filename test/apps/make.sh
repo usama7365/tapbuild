@@ -6,7 +6,7 @@ case $kind in
   expo) npx -y create-expo-app@latest "$folder" --template "default@sdk-$version" --yes --no-install ;;
   workspace)
     mkdir -p "$folder/apps"
-    (cd "$folder/apps" && npx -y create-expo-app@latest "my app" --template "default@sdk-$version" --yes --no-install)
+    (cd "$folder/apps" && npx -y create-expo-app@latest my-app --template "default@sdk-$version" --yes --no-install && rm -rf my-app/.git && mv my-app "my app")
     printf 'packages:\n  - "apps/*"\n' > "$folder/pnpm-workspace.yaml"
     echo '{ "name": "top", "private": true, "packageManager": "pnpm@10.12.1" }' > "$folder/package.json"
     ;;
