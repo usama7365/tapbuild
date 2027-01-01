@@ -1,0 +1,340 @@
+2027-01-01T20:24:57.3933190Z   KIND: kotlin
+2027-01-01T20:24:57.3936847Z   NOT_A_REAL_SECRET: ***
+2027-01-01T20:24:57.3937150Z ##[endgroup]
+2027-01-01T20:24:57.4050774Z a masked value: ***
+2027-01-01T20:25:08.6090376Z 
+2027-01-01T20:25:08.6092148Z added 584 packages in 11s
+2027-01-01T20:25:09.1922495Z - Creating native directory (./android)
+2027-01-01T20:25:09.4286948Z ✔ Created native directory
+2027-01-01T20:25:09.4293372Z - Updating package.json
+2027-01-01T20:25:09.4466058Z ✔ Updated package.json
+2027-01-01T20:25:09.4467721Z - Running prebuild
+2027-01-01T20:25:11.7769837Z ✔ Finished prebuild
+2027-01-01T20:25:13.3158900Z Downloading https://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+2027-01-01T20:25:16.3878470Z .............10%.............20%.............30%.............40%.............50%.............60%..............70%.............80%.............90%.............100%
+2027-01-01T20:25:17.8752876Z 
+2027-01-01T20:25:17.8764015Z Welcome to Gradle 9.4.1!
+2027-01-01T20:25:17.8765481Z 
+2027-01-01T20:25:17.8766283Z Here are the highlights of this release:
+2027-01-01T20:25:17.8767051Z  - Java 26 support
+2027-01-01T20:25:17.8767586Z  - Non-class-based JVM tests
+2027-01-01T20:25:17.8768187Z  - Enhanced console progress bar
+2027-01-01T20:25:17.8768550Z 
+2027-01-01T20:25:17.8769092Z For more details see https://docs.gradle.org/9.4.1/release-notes.html
+2027-01-01T20:25:17.8769714Z 
+2027-01-01T20:25:18.0753094Z Starting a Gradle Daemon (subsequent builds will be faster)
+2027-01-01T20:26:11.2815168Z > Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2027-01-01T20:32:47.5893321Z > Task :expo-dom-webview:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.5973820Z > Task :expo-dom-webview:mergeReleaseAssets
+2027-01-01T20:32:47.6053494Z > Task :expo-log-box:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.6063266Z > Task :expo-log-box:mergeReleaseAssets
+2027-01-01T20:32:47.6146631Z > Task :expo-modules-core:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.6223672Z > Task :expo-modules-core:mergeReleaseAssets
+2027-01-01T20:32:47.6294910Z > Task :react-native-gesture-handler:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.6756024Z > Task :react-native-gesture-handler:mergeReleaseAssets
+2027-01-01T20:32:47.6833534Z > Task :react-native-reanimated:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.6903371Z > Task :react-native-reanimated:mergeReleaseAssets
+2027-01-01T20:32:47.6975241Z > Task :react-native-safe-area-context:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.7079107Z > Task :react-native-safe-area-context:mergeReleaseAssets
+2027-01-01T20:32:47.7173643Z > Task :react-native-screens:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.7242004Z > Task :react-native-screens:mergeReleaseAssets
+2027-01-01T20:32:47.7315947Z > Task :react-native-worklets:generateReleaseAssets UP-TO-DATE
+2027-01-01T20:32:47.7405249Z > Task :react-native-worklets:mergeReleaseAssets
+2027-01-01T20:32:47.7780683Z > Task :expo:extractProguardFiles
+2027-01-01T20:32:47.7843516Z > Task :expo-constants:createFullJarRelease
+2027-01-01T20:32:47.7903415Z > Task :expo-constants:extractProguardFiles
+2027-01-01T20:32:47.8742072Z > Task :expo-modules-core:createFullJarRelease
+2027-01-01T20:32:47.8793331Z > Task :expo-modules-core:extractProguardFiles
+2027-01-01T20:32:47.8853323Z > Task :react-native-worklets:createFullJarRelease
+2027-01-01T20:32:47.9793663Z > Task :react-native-worklets:extractProguardFiles
+2027-01-01T20:32:49.5793811Z > Task :app:buildCMakeRelWithDebInfo[arm64-v8a]
+2027-01-01T20:32:53.9782831Z 
+2027-01-01T20:32:53.9931246Z > Task :expo:compileReleaseKotlin
+2027-01-01T20:32:53.9995258Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/ExpoModulesPackage.kt:34:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+2027-01-01T20:32:54.0101345Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:22:8 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+2027-01-01T20:32:54.0226576Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:103:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+2027-01-01T20:32:54.0324838Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:103:43 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+2027-01-01T20:32:54.0380348Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:104:21 'val reactInstanceManager: ReactInstanceManager' is deprecated. Deprecated in Java.
+2027-01-01T20:32:54.0484822Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/fetch/ExpoFetchModule.kt:15:8 'class NativeArrayBuffer : Destructible' is deprecated. Use ArrayBuffer instead.
+2027-01-01T20:32:54.0555057Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/fetch/ExpoFetchModule.kt:33:39 'constructor(reactContext: ReactContext): ForwardingCookieHandler' is deprecated. Use the default constructor.
+2027-01-01T20:32:54.0631332Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/fetch/ExpoFetchModule.kt:117:27 'constructor(byteBuffer: ByteBuffer): NativeArrayBuffer' is deprecated. Use ArrayBuffer instead.
+2027-01-01T20:32:54.0755439Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:45:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+2027-01-01T20:32:54.0831035Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:47:11 'fun deallocate(): Unit' is deprecated. Use sharedObjectDidRelease() instead.
+2027-01-01T20:32:54.0876931Z 
+2027-01-01T20:32:54.0993399Z > Task :expo:compileReleaseJavaWithJavac NO-SOURCE
+2027-01-01T20:32:54.1089657Z > Task :expo:mergeReleaseGeneratedProguardFiles
+2027-01-01T20:32:54.1203573Z > Task :expo:exportReleaseConsumerProguardFiles
+2027-01-01T20:32:54.1323436Z > Task :expo:bundleLibCompileToJarRelease
+2027-01-01T20:32:54.1793560Z > Task :expo:bundleLibRuntimeToJarRelease
+2027-01-01T20:32:54.1878383Z > Task :expo:processReleaseJavaRes
+2027-01-01T20:32:54.1963576Z > Task :expo:createFullJarRelease
+2027-01-01T20:32:54.2053523Z > Task :expo-modules-core:prepareLintJarForPublish
+2027-01-01T20:32:54.2825123Z > Task :expo-constants:prepareLintJarForPublish
+2027-01-01T20:32:54.2878606Z > Task :expo-dom-webview:createFullJarRelease
+2027-01-01T20:32:54.2958886Z > Task :expo-dom-webview:extractProguardFiles
+2027-01-01T20:32:54.3043426Z > Task :expo-dom-webview:prepareLintJarForPublish
+2027-01-01T20:32:54.3104260Z > Task :expo-log-box:createFullJarRelease
+2027-01-01T20:32:54.3163280Z > Task :expo-log-box:extractProguardFiles
+2027-01-01T20:32:54.3233312Z > Task :expo-log-box:prepareLintJarForPublish
+2027-01-01T20:32:54.3252997Z > Task :expo:prepareLintJarForPublish
+2027-01-01T20:32:54.3343403Z > Task :react-native-gesture-handler:extractProguardFiles
+2027-01-01T20:32:54.3753588Z > Task :react-native-reanimated:createFullJarRelease
+2027-01-01T20:32:54.3763181Z > Task :react-native-reanimated:extractProguardFiles
+2027-01-01T20:32:54.3823227Z > Task :react-native-reanimated:prepareLintJarForPublish
+2027-01-01T20:32:54.3873257Z > Task :react-native-gesture-handler:prepareLintJarForPublish
+2027-01-01T20:32:54.3933155Z > Task :react-native-safe-area-context:createFullJarRelease
+2027-01-01T20:32:54.3943160Z > Task :react-native-safe-area-context:extractProguardFiles
+2027-01-01T20:32:55.8743810Z 
+2027-01-01T20:32:55.8833567Z > Task :react-native-gesture-handler:compileReleaseKotlin
+2027-01-01T20:32:55.8926413Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt:799:45 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:32:55.9022805Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt:1187:45 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:32:55.9105871Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerDetectorView.kt:240:43 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:32:57.4742842Z 
+2027-01-01T20:32:57.4803588Z > Task :react-native-gesture-handler:compileReleaseJavaWithJavac
+2027-01-01T20:32:57.4863459Z > Task :react-native-gesture-handler:mergeReleaseGeneratedProguardFiles
+2027-01-01T20:32:57.4918779Z > Task :react-native-gesture-handler:exportReleaseConsumerProguardFiles
+2027-01-01T20:32:57.4975105Z > Task :react-native-gesture-handler:bundleLibCompileToJarRelease
+2027-01-01T20:32:57.5773823Z > Task :react-native-gesture-handler:bundleLibRuntimeToJarRelease
+2027-01-01T20:32:57.5783095Z > Task :react-native-gesture-handler:processReleaseJavaRes
+2027-01-01T20:32:57.5865556Z > Task :react-native-gesture-handler:createFullJarRelease
+2027-01-01T20:32:57.6783583Z > Task :react-native-screens:createFullJarRelease
+2027-01-01T20:32:57.6843286Z > Task :react-native-screens:extractProguardFiles
+2027-01-01T20:33:07.8783637Z > Task :react-native-screens:generateReleaseLintModel
+2027-01-01T20:33:07.8803361Z > Task :react-native-worklets:generateReleaseLintModel
+2027-01-01T20:33:07.8903344Z > Task :react-native-safe-area-context:generateReleaseLintModel
+2027-01-01T20:33:07.8953134Z > Task :react-native-worklets:prepareLintJarForPublish
+2027-01-01T20:33:07.8954062Z > Task :react-native-screens:prepareLintJarForPublish
+2027-01-01T20:33:07.8955029Z > Task :react-native-safe-area-context:prepareLintJarForPublish
+2027-01-01T20:33:08.3751177Z > Task :react-native-gesture-handler:checkReleaseAarMetadata
+2027-01-01T20:33:08.4742474Z > Task :react-native-gesture-handler:stripReleaseDebugSymbols
+2027-01-01T20:33:08.5742580Z > Task :react-native-gesture-handler:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:08.5753173Z > Task :react-native-gesture-handler:extractDeepLinksForAarRelease
+2027-01-01T20:33:08.6742658Z > Task :react-native-reanimated:generateReleaseLintModel
+2027-01-01T20:33:10.6814609Z > Task :react-native-reanimated:checkReleaseAarMetadata
+2027-01-01T20:33:10.7787675Z > Task :react-native-reanimated:stripReleaseDebugSymbols
+2027-01-01T20:33:10.7837758Z > Task :react-native-reanimated:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:10.7886511Z > Task :react-native-reanimated:extractDeepLinksForAarRelease
+2027-01-01T20:33:12.7823548Z > Task :expo-modules-core:generateReleaseLintModel
+2027-01-01T20:33:12.7913221Z > Task :expo-constants:generateReleaseLintModel
+2027-01-01T20:33:12.8743591Z > Task :expo-dom-webview:generateReleaseLintModel
+2027-01-01T20:33:13.0763521Z > Task :expo-log-box:generateReleaseLintModel
+2027-01-01T20:33:21.3743961Z > Task :react-native-reanimated:extractReleaseAnnotations
+2027-01-01T20:33:21.3823298Z > Task :react-native-gesture-handler:extractReleaseAnnotations
+2027-01-01T20:33:21.3903327Z > Task :react-native-reanimated:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:22.3753641Z > Task :react-native-reanimated:mergeReleaseJavaResource
+2027-01-01T20:33:22.4803700Z > Task :react-native-gesture-handler:generateReleaseLintModel
+2027-01-01T20:33:22.4863435Z > Task :react-native-gesture-handler:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:22.5763410Z > Task :react-native-reanimated:syncReleaseLibJars
+2027-01-01T20:33:22.5793265Z > Task :react-native-gesture-handler:mergeReleaseJavaResource
+2027-01-01T20:33:22.7783910Z > Task :react-native-gesture-handler:syncReleaseLibJars
+2027-01-01T20:33:22.7843295Z > Task :react-native-gesture-handler:bundleReleaseLocalLintAar
+2027-01-01T20:33:22.9775660Z > Task :react-native-safe-area-context:checkReleaseAarMetadata
+2027-01-01T20:33:22.9883545Z > Task :react-native-safe-area-context:stripReleaseDebugSymbols NO-SOURCE
+2027-01-01T20:33:22.9935934Z > Task :react-native-safe-area-context:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:22.9978361Z > Task :react-native-safe-area-context:extractDeepLinksForAarRelease
+2027-01-01T20:33:23.0803646Z > Task :react-native-safe-area-context:extractReleaseAnnotations
+2027-01-01T20:33:23.0843474Z > Task :react-native-safe-area-context:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:23.1753565Z > Task :react-native-reanimated:bundleReleaseLocalLintAar
+2027-01-01T20:33:23.1812842Z > Task :react-native-safe-area-context:mergeReleaseJavaResource
+2027-01-01T20:33:23.2743657Z > Task :react-native-safe-area-context:syncReleaseLibJars
+2027-01-01T20:33:23.2803367Z > Task :react-native-safe-area-context:bundleReleaseLocalLintAar
+2027-01-01T20:33:23.4753590Z > Task :react-native-screens:checkReleaseAarMetadata
+2027-01-01T20:33:23.5773318Z > Task :react-native-screens:stripReleaseDebugSymbols
+2027-01-01T20:33:23.5863581Z > Task :react-native-screens:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:23.5893174Z > Task :react-native-screens:extractDeepLinksForAarRelease
+2027-01-01T20:33:23.6763625Z > Task :react-native-screens:extractReleaseAnnotations
+2027-01-01T20:33:23.7773754Z > Task :react-native-screens:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:23.8793598Z > Task :react-native-screens:mergeReleaseJavaResource
+2027-01-01T20:33:24.2773492Z > Task :expo:generateReleaseLintModel
+2027-01-01T20:33:24.5743565Z > Task :expo-modules-core:checkReleaseAarMetadata
+2027-01-01T20:33:24.6803601Z > Task :expo:checkReleaseAarMetadata
+2027-01-01T20:33:24.6863290Z > Task :expo:stripReleaseDebugSymbols NO-SOURCE
+2027-01-01T20:33:24.6934253Z > Task :react-native-screens:syncReleaseLibJars
+2027-01-01T20:33:24.7763884Z > Task :react-native-screens:bundleReleaseLocalLintAar
+2027-01-01T20:33:24.8773578Z > Task :expo:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:24.8833278Z > Task :expo:extractDeepLinksForAarRelease
+2027-01-01T20:33:24.8863206Z > Task :expo-modules-core:extractDeepLinksForAarRelease
+2027-01-01T20:33:24.9778870Z > Task :expo-modules-core:stripReleaseDebugSymbols
+2027-01-01T20:33:24.9871334Z > Task :expo-modules-core:extractReleaseAnnotations
+2027-01-01T20:33:25.0765940Z > Task :react-native-worklets:checkReleaseAarMetadata
+2027-01-01T20:33:25.0843158Z > Task :expo-modules-core:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:25.0953487Z > Task :expo-modules-core:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:25.1083904Z > Task :expo-modules-core:mergeReleaseJavaResource
+2027-01-01T20:33:25.1793645Z > Task :react-native-worklets:stripReleaseDebugSymbols
+2027-01-01T20:33:25.1853447Z > Task :react-native-worklets:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:25.1913275Z > Task :react-native-worklets:extractDeepLinksForAarRelease
+2027-01-01T20:33:25.1943161Z > Task :react-native-worklets:extractReleaseAnnotations
+2027-01-01T20:33:25.2003215Z > Task :react-native-worklets:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:25.2033152Z > Task :react-native-worklets:mergeReleaseJavaResource
+2027-01-01T20:33:25.3850071Z > Task :react-native-worklets:syncReleaseLibJars
+2027-01-01T20:33:25.5765193Z > Task :react-native-worklets:bundleReleaseLocalLintAar
+2027-01-01T20:33:25.6753531Z > Task :expo:extractReleaseAnnotations
+2027-01-01T20:33:25.6805290Z > Task :expo:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:25.7741667Z > Task :expo:mergeReleaseJavaResource
+2027-01-01T20:33:25.7787688Z > Task :expo:syncReleaseLibJars
+2027-01-01T20:33:25.8793723Z > Task :expo:bundleReleaseLocalLintAar
+2027-01-01T20:33:25.9753590Z > Task :expo-log-box:checkReleaseAarMetadata
+2027-01-01T20:33:25.9795472Z > Task :expo-log-box:stripReleaseDebugSymbols NO-SOURCE
+2027-01-01T20:33:25.9831708Z > Task :expo-log-box:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:25.9853148Z > Task :expo-log-box:extractDeepLinksForAarRelease
+2027-01-01T20:33:26.0772758Z > Task :expo-log-box:extractReleaseAnnotations
+2027-01-01T20:33:26.0817837Z > Task :expo-log-box:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:26.0874937Z > Task :expo-log-box:mergeReleaseJavaResource
+2027-01-01T20:33:26.0953463Z > Task :expo-dom-webview:checkReleaseAarMetadata
+2027-01-01T20:33:26.1015326Z > Task :expo-dom-webview:stripReleaseDebugSymbols NO-SOURCE
+2027-01-01T20:33:26.1043925Z > Task :expo-dom-webview:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:26.1149972Z > Task :expo-dom-webview:extractDeepLinksForAarRelease
+2027-01-01T20:33:26.1203882Z > Task :expo-log-box:syncReleaseLibJars
+2027-01-01T20:33:26.1753679Z > Task :expo-log-box:bundleReleaseLocalLintAar
+2027-01-01T20:33:26.1758274Z > Task :expo-constants:checkReleaseAarMetadata
+2027-01-01T20:33:26.1817746Z > Task :expo-constants:stripReleaseDebugSymbols NO-SOURCE
+2027-01-01T20:33:26.1883685Z > Task :expo-constants:copyReleaseJniLibsProjectAndLocalJars
+2027-01-01T20:33:26.1928700Z > Task :expo-dom-webview:extractReleaseAnnotations
+2027-01-01T20:33:26.1973158Z > Task :expo-constants:extractDeepLinksForAarRelease
+2027-01-01T20:33:26.2023879Z > Task :expo-dom-webview:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:26.2833614Z > Task :expo-dom-webview:mergeReleaseJavaResource
+2027-01-01T20:33:26.2873254Z > Task :expo-constants:extractReleaseAnnotations
+2027-01-01T20:33:26.2893809Z > Task :expo-constants:mergeReleaseConsumerProguardFiles
+2027-01-01T20:33:26.2943333Z > Task :expo-constants:mergeReleaseJavaResource
+2027-01-01T20:33:26.3013090Z > Task :expo-dom-webview:syncReleaseLibJars
+2027-01-01T20:33:26.3094722Z > Task :expo-dom-webview:bundleReleaseLocalLintAar
+2027-01-01T20:33:26.3748506Z > Task :expo-dom-webview:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.3762987Z > Task :expo-constants:syncReleaseLibJars
+2027-01-01T20:33:26.3823097Z > Task :expo-log-box:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.3943401Z > Task :react-native-worklets:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.3996629Z > Task :expo-constants:bundleReleaseLocalLintAar
+2027-01-01T20:33:26.4053176Z > Task :expo:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4097334Z > Task :react-native-reanimated:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4156777Z > Task :expo-constants:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4173127Z > Task :react-native-reanimated:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:26.4233216Z > Task :react-native-safe-area-context:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:26.4323280Z > Task :react-native-safe-area-context:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4373374Z > Task :react-native-gesture-handler:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4413155Z > Task :react-native-screens:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:26.4503361Z > Task :react-native-gesture-handler:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:26.4563213Z > Task :react-native-worklets:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:26.4593089Z > Task :react-native-screens:writeReleaseLintModelMetadata
+2027-01-01T20:33:26.4773386Z > Task :expo-constants:generateReleaseLintVitalModel
+2027-01-01T20:33:26.5753568Z > Task :expo-dom-webview:generateReleaseLintVitalModel
+2027-01-01T20:33:26.5813093Z > Task :expo:generateReleaseLintVitalModel
+2027-01-01T20:33:26.6763575Z > Task :expo-log-box:generateReleaseLintVitalModel
+2027-01-01T20:33:26.6874366Z > Task :react-native-gesture-handler:generateReleaseLintVitalModel
+2027-01-01T20:33:26.6933354Z > Task :react-native-safe-area-context:generateReleaseLintVitalModel
+2027-01-01T20:33:26.7755833Z > Task :react-native-reanimated:generateReleaseLintVitalModel
+2027-01-01T20:33:26.7782708Z > Task :react-native-worklets:generateReleaseLintVitalModel
+2027-01-01T20:33:26.7783577Z > Task :react-native-screens:generateReleaseLintVitalModel
+2027-01-01T20:33:26.8753845Z > Task :expo-constants:bundleReleaseAar
+2027-01-01T20:33:26.8754990Z > Task :expo-modules-core:syncReleaseLibJars
+2027-01-01T20:33:26.8813166Z > Task :expo:bundleReleaseAar
+2027-01-01T20:33:26.8873053Z > Task :expo-constants:mergeReleaseResources
+2027-01-01T20:33:27.0756943Z > Task :expo-modules-core:bundleReleaseLocalLintAar
+2027-01-01T20:33:27.5742794Z > Task :expo-modules-core:writeReleaseLintModelMetadata
+2027-01-01T20:33:27.5806156Z > Task :expo-constants:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:27.5904594Z > Task :expo-dom-webview:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:27.5963353Z > Task :expo-log-box:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:27.6011257Z > Task :expo-modules-core:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:27.6773653Z > Task :expo-modules-core:generateReleaseLintVitalModel
+2027-01-01T20:33:27.7768086Z > Task :expo-dom-webview:bundleReleaseAar
+2027-01-01T20:33:27.7843341Z > Task :expo-dom-webview:mergeReleaseResources
+2027-01-01T20:33:27.9804137Z > Task :expo-constants:verifyReleaseResources
+2027-01-01T20:33:27.9808325Z > Task :expo-constants:assembleRelease
+2027-01-01T20:33:28.0753582Z > Task :expo-log-box:bundleReleaseAar
+2027-01-01T20:33:28.1783589Z > Task :expo-dom-webview:verifyReleaseResources
+2027-01-01T20:33:28.1833374Z > Task :expo-dom-webview:assembleRelease
+2027-01-01T20:33:29.6742221Z > Task :expo-modules-core:bundleReleaseAar
+2027-01-01T20:33:30.1753511Z > Task :expo-log-box:mergeReleaseResources
+2027-01-01T20:33:32.3763877Z > Task :expo-modules-core:mergeReleaseResources
+2027-01-01T20:33:35.2753393Z > Task :expo:mergeReleaseResources
+2027-01-01T20:33:35.2813261Z > Task :expo:lintVitalAnalyzeRelease SKIPPED
+2027-01-01T20:33:38.8793587Z > Task :expo-log-box:verifyReleaseResources
+2027-01-01T20:33:38.8943564Z > Task :expo-log-box:assembleRelease
+2027-01-01T20:33:39.0755142Z > Task :react-native-gesture-handler:bundleReleaseAar
+2027-01-01T20:33:39.2753609Z > Task :expo-modules-core:verifyReleaseResources
+2027-01-01T20:33:39.2773287Z > Task :expo-modules-core:assembleRelease
+2027-01-01T20:33:40.6803936Z > Task :react-native-gesture-handler:mergeReleaseResources
+2027-01-01T20:33:42.3763490Z > Task :expo:verifyReleaseResources
+2027-01-01T20:33:42.3823126Z > Task :expo:assembleRelease
+2027-01-01T20:33:42.4773703Z > Task :react-native-safe-area-context:bundleReleaseAar
+2027-01-01T20:33:43.2773598Z > Task :react-native-gesture-handler:verifyReleaseResources
+2027-01-01T20:33:43.2833170Z > Task :react-native-gesture-handler:assembleRelease
+2027-01-01T20:33:43.4823573Z > Task :react-native-screens:bundleReleaseAar
+2027-01-01T20:33:43.6743717Z > Task :react-native-safe-area-context:mergeReleaseResources
+2027-01-01T20:33:46.1773613Z > Task :react-native-reanimated:bundleReleaseAar
+2027-01-01T20:33:46.7753644Z > Task :react-native-safe-area-context:verifyReleaseResources
+2027-01-01T20:33:46.7805261Z > Task :react-native-safe-area-context:assembleRelease
+2027-01-01T20:33:46.8751759Z > Task :react-native-screens:mergeReleaseResources
+2027-01-01T20:33:48.2744238Z > Task :react-native-reanimated:mergeReleaseResources
+2027-01-01T20:33:49.3763645Z > Task :react-native-worklets:bundleReleaseAar
+2027-01-01T20:33:50.6773669Z > Task :react-native-reanimated:verifyReleaseResources
+2027-01-01T20:33:50.6803243Z > Task :react-native-reanimated:assembleRelease
+2027-01-01T20:33:50.6804134Z > Task :react-native-worklets:mergeReleaseResources
+2027-01-01T20:33:52.1763551Z > Task :react-native-screens:verifyReleaseResources
+2027-01-01T20:33:52.1823078Z > Task :react-native-screens:assembleRelease
+2027-01-01T20:33:52.4773708Z > Task :react-native-worklets:verifyReleaseResources
+2027-01-01T20:33:52.4803116Z > Task :react-native-worklets:assembleRelease
+2027-01-01T20:34:33.1747215Z > Task :app:generateReleaseResValues
+2027-01-01T20:34:33.2749654Z > Task :app:generateReleaseResources
+2027-01-01T20:34:33.2757066Z > Task :app:packageReleaseResources
+2027-01-01T20:34:33.3763707Z > Task :app:processReleaseNavigationResources
+2027-01-01T20:34:33.4743435Z > Task :app:javaPreCompileRelease
+2027-01-01T20:34:34.1757480Z > Task :app:mergeReleaseNativeLibs
+2027-01-01T20:34:34.1784931Z > Task :app:parseReleaseLocalResources
+2027-01-01T20:34:34.1786206Z > Task :app:mergeReleaseArtProfile
+2027-01-01T20:34:34.5742852Z > Task :app:generateReleaseRFile
+2027-01-01T20:34:34.5743740Z > Task :app:checkReleaseAarMetadata
+2027-01-01T20:34:34.6803724Z > Task :app:stripReleaseDebugSymbols
+2027-01-01T20:34:34.7744875Z > Task :app:mapReleaseSourceSetPaths
+2027-01-01T20:34:34.9762194Z > Task :app:compileReleaseNavigationResources
+2027-01-01T20:34:35.2809275Z > Task :app:extractReleaseNativeSymbolTables
+2027-01-01T20:34:35.5758536Z e: file:///home/runner/work/tapbuild-proof/tapbuild-proof/android/app/src/main/java/com/usama7365/tapbuildproof/MainActivity.kt:66:19 Initializer type mismatch: expected 'Int', actual 'String'.
+2027-01-01T20:34:35.5760075Z 
+2027-01-01T20:34:35.5783098Z > Task :app:compileReleaseKotlin FAILED
+2027-01-01T20:34:37.4741071Z 
+2027-01-01T20:34:37.4742870Z > Task :app:mergeReleaseResources
+2027-01-01T20:34:37.5740977Z 
+2027-01-01T20:34:37.5745230Z 
+2027-01-01T20:34:37.5746987Z [Incubating] Problems report is available at: file:///home/runner/work/tapbuild-proof/tapbuild-proof/android/build/reports/problems/problems-report.html
+2027-01-01T20:34:37.5748780Z 
+2027-01-01T20:34:37.5749915Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2027-01-01T20:34:37.5751110Z 
+2027-01-01T20:34:37.5752968Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2027-01-01T20:34:37.5754331Z 
+2027-01-01T20:34:37.5756077Z For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2027-01-01T20:34:37.5758410Z 494 actionable tasks: 494 executed
+2027-01-01T20:34:37.5773803Z FAILURE: Build failed with an exception.
+2027-01-01T20:34:37.5782668Z 
+2027-01-01T20:34:37.5793104Z * What went wrong:
+2027-01-01T20:34:37.5794232Z Execution failed for task ':app:compileReleaseKotlin'.
+2027-01-01T20:34:37.5796344Z > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+2027-01-01T20:34:37.5798972Z    > Compilation error. See log for more details
+2027-01-01T20:34:37.5811646Z 
+2027-01-01T20:34:37.5811963Z * Try:
+2027-01-01T20:34:37.5813735Z > Run with --stacktrace option to get the stack trace.
+2027-01-01T20:34:37.5814822Z > Run with --info or --debug option to get more log output.
+2027-01-01T20:34:37.5816141Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+2027-01-01T20:34:37.5817196Z > Get more help at https://help.gradle.org.
+2027-01-01T20:34:37.5817826Z 
+2027-01-01T20:34:37.5818151Z BUILD FAILED in 9m 24s
+2027-01-01T20:34:38.0437589Z ##[error]Process completed with exit code 1.
+2027-01-01T20:34:38.0640492Z Post job cleanup.
+2027-01-01T20:34:38.3422484Z [command]/usr/bin/git version
+2027-01-01T20:34:38.3474748Z git version 2.56.1
+2027-01-01T20:34:38.3527969Z Temporarily overriding HOME='/home/runner/work/_temp/57f0bec8-1223-415a-9b05-7f4e52978c58' before making global git config changes
+2027-01-01T20:34:38.3529984Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-01T20:34:38.3539583Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/tapbuild-proof/tapbuild-proof
+2027-01-01T20:34:38.3591902Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-01T20:34:38.3636238Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-01T20:34:38.4025800Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-01T20:34:38.4061971Z http.https://github.com/.extraheader
+2027-01-01T20:34:38.4076455Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-01T20:34:38.4124465Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-01T20:34:38.4514047Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-01T20:34:38.4567096Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-01T20:34:38.5050738Z Cleaning up orphan processes
+2027-01-01T20:34:38.5560024Z Terminate orphan process: pid (2568) (java)
+2027-01-01T20:34:38.5607727Z Terminate orphan process: pid (2810) (java)
+2027-01-01T20:34:38.5723303Z Terminate orphan process: pid (2811) (java)
+2027-01-01T20:34:38.5761258Z Terminate orphan process: pid (2889) (java)
+2027-01-01T20:34:38.5837636Z Terminate orphan process: pid (3427) (java)
+2027-01-01T20:34:38.5948511Z Terminate orphan process: pid (3792) (java)
+2027-01-01T20:34:38.6356770Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

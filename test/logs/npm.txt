@@ -1,0 +1,126 @@
+2027-01-01T20:25:03.3136647Z shell: /usr/bin/bash {0}
+2027-01-01T20:25:03.3136950Z env:
+2027-01-01T20:25:03.3137145Z   KIND: npm
+2027-01-01T20:25:03.3140514Z   NOT_A_REAL_SECRET: ***
+2027-01-01T20:25:03.3140777Z ##[endgroup]
+2027-01-01T20:25:03.3238229Z a masked value: ***
+2027-01-01T20:25:06.6593175Z npm error code EUSAGE
+2027-01-01T20:25:06.6620595Z npm error
+2027-01-01T20:25:06.6622017Z npm error `npm ci` can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync. Please update your lock file with `npm install` before continuing.
+2027-01-01T20:25:06.6623236Z npm error
+2027-01-01T20:25:06.6623982Z npm error Invalid: lock file's react-native-screens@4.31.0 does not satisfy react-native-screens@4.0.0
+2027-01-01T20:25:06.6624808Z npm error Missing: react-native-screens@4.31.0 from lock file
+2027-01-01T20:25:06.6625274Z npm error
+2027-01-01T20:25:06.6626000Z npm error Clean install a project
+2027-01-01T20:25:06.6626374Z npm error
+2027-01-01T20:25:06.6626636Z npm error Usage:
+2027-01-01T20:25:06.6626972Z npm error npm ci
+2027-01-01T20:25:06.6627193Z npm error
+2027-01-01T20:25:06.6627404Z npm error Options:
+2027-01-01T20:25:06.6627839Z npm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]
+2027-01-01T20:25:06.6628406Z npm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]
+2027-01-01T20:25:06.6628949Z npm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]
+2027-01-01T20:25:06.6629511Z npm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts]
+2027-01-01T20:25:06.6630147Z npm error [--allow-directory <all|none|root>] [--allow-file <all|none|root>]
+2027-01-01T20:25:06.6630650Z npm error [--allow-git <all|none|root>] [--allow-remote <all|none|root>]
+2027-01-01T20:25:06.6631256Z npm error [--allow-scripts <package-list> [--allow-scripts <package-list> ...]]
+2027-01-01T20:25:06.6631859Z npm error [--strict-allow-scripts] [--dangerously-allow-all-scripts] [--no-audit]
+2027-01-01T20:25:06.6632287Z npm error [--no-bin-links] [--no-fund] [--dry-run]
+2027-01-01T20:25:06.6632742Z npm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]
+2027-01-01T20:25:06.6633285Z npm error [--workspaces] [--include-workspace-root] [--install-links]
+2027-01-01T20:25:06.6633644Z npm error
+2027-01-01T20:25:06.6633889Z npm error   --install-strategy
+2027-01-01T20:25:06.6634274Z npm error     Sets the strategy for installing packages in node_modules.
+2027-01-01T20:25:06.6634585Z npm error
+2027-01-01T20:25:06.6634865Z npm error   --legacy-bundling
+2027-01-01T20:25:06.6635332Z npm error     Instead of hoisting package installs in `node_modules`, install packages
+2027-01-01T20:25:06.6635680Z npm error
+2027-01-01T20:25:06.6635891Z npm error   --global-style
+2027-01-01T20:25:06.6636278Z npm error     Only install direct dependencies in the top level `node_modules`,
+2027-01-01T20:25:06.6636612Z npm error
+2027-01-01T20:25:06.6637005Z npm error   --omit
+2027-01-01T20:25:06.6637360Z npm error     Dependency types to omit from the installation tree on disk.
+2027-01-01T20:25:06.6637679Z npm error
+2027-01-01T20:25:06.6637869Z npm error   --include
+2027-01-01T20:25:06.6638259Z npm error     Option that allows for defining which types of dependencies to install.
+2027-01-01T20:25:06.6638600Z npm error
+2027-01-01T20:25:06.6638820Z npm error   --strict-peer-deps
+2027-01-01T20:25:06.6639205Z npm error     If set to `true`, and `--legacy-peer-deps` is not set, then _any_
+2027-01-01T20:25:06.6639512Z npm error
+2027-01-01T20:25:06.6639733Z npm error   --foreground-scripts
+2027-01-01T20:25:06.6640332Z npm error     Run all build scripts (ie, `preinstall`, `install`, and
+2027-01-01T20:25:06.6640741Z npm error
+2027-01-01T20:25:06.6640943Z npm error   --ignore-scripts
+2027-01-01T20:25:06.6641326Z npm error     If true, npm does not run scripts specified in package.json files.
+2027-01-01T20:25:06.6641662Z npm error
+2027-01-01T20:25:06.6641870Z npm error   --allow-directory
+2027-01-01T20:25:06.6642257Z npm error     Limits the ability for npm to install dependencies from directories.
+2027-01-01T20:25:06.6642593Z npm error
+2027-01-01T20:25:06.6642785Z npm error   --allow-file
+2027-01-01T20:25:06.6643173Z npm error     Limits the ability for npm to install dependencies from tarball files.
+2027-01-01T20:25:06.6643510Z npm error
+2027-01-01T20:25:06.6643701Z npm error   --allow-git
+2027-01-01T20:25:06.6644075Z npm error     Limits the ability for npm to fetch dependencies from git references.
+2027-01-01T20:25:06.6644402Z npm error
+2027-01-01T20:25:06.6644605Z npm error   --allow-remote
+2027-01-01T20:25:06.6644955Z npm error     Limits the ability for npm to fetch dependencies from urls.
+2027-01-01T20:25:06.6645259Z npm error
+2027-01-01T20:25:06.6645462Z npm error   --allow-scripts
+2027-01-01T20:25:06.6645853Z npm error     Comma-separated list of packages whose install-time lifecycle scripts
+2027-01-01T20:25:06.6646341Z npm error
+2027-01-01T20:25:06.6646580Z npm error   --strict-allow-scripts
+2027-01-01T20:25:06.6646979Z npm error     If `true`, turn the install-script policy from a warning into a hard
+2027-01-01T20:25:06.6647334Z npm error
+2027-01-01T20:25:06.6647672Z npm error   --dangerously-allow-all-scripts
+2027-01-01T20:25:06.6648089Z npm error     If `true`, bypass the `allowScripts` policy entirely and run every
+2027-01-01T20:25:06.6648410Z npm error
+2027-01-01T20:25:06.6648605Z npm error   --audit
+2027-01-01T20:25:06.6648984Z npm error     When "true" submit audit reports alongside the current npm command to the
+2027-01-01T20:25:06.6649321Z npm error
+2027-01-01T20:25:06.6649520Z npm error   --bin-links
+2027-01-01T20:25:06.6649890Z npm error     Tells npm to create symlinks (or `.cmd` shims on Windows) for package
+2027-01-01T20:25:06.6650403Z npm error
+2027-01-01T20:25:06.6650602Z npm error   --fund
+2027-01-01T20:25:06.6650956Z npm error     When "true" displays the message at the end of each `npm install`
+2027-01-01T20:25:06.6651276Z npm error
+2027-01-01T20:25:06.6651463Z npm error   --dry-run
+2027-01-01T20:25:06.6651853Z npm error     Indicates that you don't want npm to make any changes and that it should
+2027-01-01T20:25:06.6652203Z npm error
+2027-01-01T20:25:06.6652402Z npm error   -w|--workspace
+2027-01-01T20:25:06.6652809Z npm error     Enable running a command in the context of the configured workspaces of the
+2027-01-01T20:25:06.6653158Z npm error
+2027-01-01T20:25:06.6653348Z npm error   --workspaces
+2027-01-01T20:25:06.6653723Z npm error     Set to true to run the command in the context of **all** configured
+2027-01-01T20:25:06.6654044Z npm error
+2027-01-01T20:25:06.6654275Z npm error   --include-workspace-root
+2027-01-01T20:25:06.6654691Z npm error     Include the workspace root when workspaces are enabled for a command.
+2027-01-01T20:25:06.6655020Z npm error
+2027-01-01T20:25:06.6655223Z npm error   --install-links
+2027-01-01T20:25:06.6655617Z npm error     When set file: protocol dependencies will be packed and installed as
+2027-01-01T20:25:06.6656108Z npm error
+2027-01-01T20:25:06.6656288Z npm error
+2027-01-01T20:25:06.6656599Z npm error aliases: clean-install, ic, install-clean, isntall-clean
+2027-01-01T20:25:06.6656913Z npm error
+2027-01-01T20:25:06.6657134Z npm error Run "npm help ci" for more info
+2027-01-01T20:25:06.6657671Z npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2027-01-01T20_25_03_370Z-debug-0.log
+2027-01-01T20:25:07.1274426Z npm warn exec The following package was not found and will be installed: expo@58.1.5
+2027-01-01T20:25:19.4214582Z ConfigError: Cannot determine the project's Expo SDK version because the module `expo` is not installed. Install it with `npm install expo` and try again.
+2027-01-01T20:25:19.4774482Z /home/runner/work/_temp/08b96f10-2d56-43bb-bdb8-bfc2768c1cf2.sh: line 6: cd: android: No such file or directory
+2027-01-01T20:25:19.4776295Z /home/runner/work/_temp/08b96f10-2d56-43bb-bdb8-bfc2768c1cf2.sh: line 9: ./gradlew: No such file or directory
+2027-01-01T20:25:19.4793158Z ##[error]Process completed with exit code 127.
+2027-01-01T20:25:19.4909877Z Post job cleanup.
+2027-01-01T20:25:19.5626171Z [command]/usr/bin/git version
+2027-01-01T20:25:19.5663806Z git version 2.56.1
+2027-01-01T20:25:19.5694071Z Temporarily overriding HOME='/home/runner/work/_temp/95c76617-5d89-4be3-8eaf-c5f75cefa2ae' before making global git config changes
+2027-01-01T20:25:19.5695622Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-01T20:25:19.5698902Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/tapbuild-proof/tapbuild-proof
+2027-01-01T20:25:19.5738333Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-01T20:25:19.5773574Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-01T20:25:19.6062379Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-01T20:25:19.6091619Z http.https://github.com/.extraheader
+2027-01-01T20:25:19.6115922Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-01T20:25:19.6161606Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-01T20:25:19.6454191Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-01T20:25:19.6486189Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-01T20:25:19.6876871Z Cleaning up orphan processes
+2027-01-01T20:25:19.7252615Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

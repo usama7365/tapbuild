@@ -1,0 +1,131 @@
+2027-01-01T20:40:31.9282537Z > Task :react-native-screens:compileReleaseKotlin
+2027-01-01T20:40:41.4312854Z 
+2027-01-01T20:40:41.4342351Z > Task :react-native-safe-area-context:compileReleaseKotlin
+2027-01-01T20:40:41.4416490Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaProviderManager.kt:46:19 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:40:41.4421915Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:12:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+2027-01-01T20:40:41.4454364Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:55:54 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+2027-01-01T20:40:41.4503852Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:9:32 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+2027-01-01T20:40:41.4518474Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:110:61 'class NativeViewHierarchyOptimizer : Any' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+2027-01-01T20:40:42.2323166Z Error: Unable to resolve module ./does-not-exist from /home/runner/work/tapbuild-proof/tapbuild-proof/src/app/index.tsx: 
+2027-01-01T20:40:42.2324020Z 
+2027-01-01T20:40:42.2342200Z > Task :app:createBundleReleaseJsAndAssets
+2027-01-01T20:40:42.2351684Z 
+2027-01-01T20:40:42.2382103Z None of these files exist:
+2027-01-01T20:40:42.2382969Z Android Bundling failed 47177ms node_modules/expo-router/entry.js (1647 modules)
+2027-01-01T20:40:42.2443843Z   * src/app/does-not-exist(.android.ts|.native.ts|.ts|.android.tsx|.native.tsx|.tsx|.android.mjs|.native.mjs|.mjs|.android.js|.native.js|.js|.android.jsx|.native.jsx|.jsx|.android.json|.native.json|.json|.android.cjs|.native.cjs|.cjs|.android.scss|.native.scss|.scss|.android.sass|.native.sass|.sass|.android.css|.native.css|.css)
+2027-01-01T20:40:42.2446253Z Unable to resolve "./does-not-exist" from "src/app/index.tsx"
+2027-01-01T20:40:42.2501914Z   * src/app/does-not-exist
+2027-01-01T20:40:42.2503872Z [0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m'./does-not-exist'[39m[33m;[39m
+2027-01-01T20:40:42.2532851Z [0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m'./does-not-exist'[39m[33m;[39m
+2027-01-01T20:40:42.2533895Z  [90m   |[39m         [31m[1m^[22m[39m
+2027-01-01T20:40:42.2565793Z  [90m   |[39m         [31m[1m^[22m[39m
+2027-01-01T20:40:42.2566954Z  [90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mDevice[39m [36mfrom[39m [32m'expo-device'[39m[33m;[39m
+2027-01-01T20:40:42.2592502Z  [90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mDevice[39m [36mfrom[39m [32m'expo-device'[39m[33m;[39m
+2027-01-01T20:40:42.2594084Z  [90m 3 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+2027-01-01T20:40:42.2612583Z  [90m 4 |[39m [36mimport[39m { [33mSafeAreaView[39m } [36mfrom[39m [32m'react-native-safe-area-context'[39m[33m;[39m[0m
+2027-01-01T20:40:42.2622640Z  [90m 3 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+2027-01-01T20:40:42.2632489Z  [90m 4 |[39m [36mimport[39m { [33mSafeAreaView[39m } [36mfrom[39m [32m'react-native-safe-area-context'[39m[33m;[39m[0m
+2027-01-01T20:40:42.2633202Z 
+2027-01-01T20:40:42.2651653Z 
+2027-01-01T20:40:42.2651932Z Import stack:
+2027-01-01T20:40:42.2681853Z Import stack:
+2027-01-01T20:40:42.2682101Z 
+2027-01-01T20:40:42.2691728Z  src/app/index.tsx
+2027-01-01T20:40:42.2711547Z 
+2027-01-01T20:40:42.2711964Z  src/app/index.tsx
+2027-01-01T20:40:42.2712437Z  | import "./does-not-exist"
+2027-01-01T20:40:42.2741880Z  | import "./does-not-exist"
+2027-01-01T20:40:42.2742209Z 
+2027-01-01T20:40:42.2771614Z 
+2027-01-01T20:40:42.2771918Z  src/app (require.context)
+2027-01-01T20:40:42.2801782Z  src/app (require.context)
+2027-01-01T20:40:42.2802114Z 
+2027-01-01T20:40:42.2802363Z 
+2027-01-01T20:40:42.6331929Z 
+2027-01-01T20:40:42.6382278Z > Task :app:createBundleReleaseJsAndAssets FAILED
+2027-01-01T20:40:57.3274719Z > Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+2027-01-01T20:41:01.1278266Z 
+2027-01-01T20:41:01.1279049Z > Task :react-native-screens:compileReleaseKotlin
+2027-01-01T20:41:01.1280721Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:70:9 The corresponding parameter in the supertype 'BaseReactPackage' is named 'name'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1284378Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:71:9 The corresponding parameter in the supertype 'BaseReactPackage' is named 'reactContext'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1287514Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:83:17 'constructor(name: String, className: String, canOverrideExistingModule: Boolean, needsEagerInit: Boolean, hasConstants: Boolean, isCxxModule: Boolean, isTurboModule: Boolean): ReactModuleInfo' is deprecated. This constructor is deprecated and will be removed in the future. Use ReactModuleInfo(String, String, boolean, boolean, boolean, boolean)].
+2027-01-01T20:41:01.1290254Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:55:77 Unchecked cast of '(CoordinatorLayout.Behavior<View!>?..CoordinatorLayout.Behavior<*>?)' to 'BottomSheetBehavior<Screen>'.
+2027-01-01T20:41:01.1293375Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:60:33 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1296817Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:525:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1300713Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainer.kt:73:74 'static field HIDE_NOT_ALWAYS: Int' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1304916Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainer.kt:252:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1309539Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainer.kt:262:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1314308Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:233:37 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1318695Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:250:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1323326Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:266:22 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1328073Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:342:22 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1332661Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStack.kt:120:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1337422Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:183:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1341385Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:240:31 'var targetElevation: Float' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1344740Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:243:13 'fun setHasOptionsMenu(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1349153Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:454:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+2027-01-01T20:41:01.1353460Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:461:22 'fun onPrepareOptionsMenu(p0: Menu): Unit' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1357794Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:464:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+2027-01-01T20:41:01.1362226Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:469:22 'fun onCreateOptionsMenu(p0: Menu, p1: MenuInflater): Unit' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1366468Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:204:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1371323Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:214:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1375898Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:48:42 'fun replaceSystemWindowInsets(p0: Int, p1: Int, p2: Int, p3: Int): @NonNull() WindowInsetsCompat' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1379818Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:49:39 'val systemWindowInsetLeft: Int' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1383734Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:51:39 'val systemWindowInsetRight: Int' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1387313Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:52:39 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.1391606Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt:105:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1395906Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarView.kt:137:29 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1400628Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:70:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchX'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1405847Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:71:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchY'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1410662Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:75:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchX'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1415883Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:76:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchY'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1420752Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/common/event/BaseEventEmitter.kt:12:38 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+2027-01-01T20:41:01.1425847Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:64:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchX'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1431079Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:65:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchY'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1436433Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:69:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchX'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1441858Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:70:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchY'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1446885Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:11:8 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+2027-01-01T20:41:01.1462753Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:39:33 'fun getEventDispatcher(context: ReactContext, uiManagerType: Int): EventDispatcher?' is deprecated. UIManagerType is no longer needed.
+2027-01-01T20:41:01.1467664Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:44:13 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+2027-01-01T20:41:01.1472892Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetHostViewManager.kt:38:9 The corresponding parameter in the supertype 'ViewGroupManager' is named 'view'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1478592Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/tabs/host/TabsHostViewManager.kt:44:9 The corresponding parameter in the supertype 'ViewGroupManager' is named 'view'. This may cause problems when calling this function with named arguments.
+2027-01-01T20:41:01.1483219Z w: file:///home/runner/work/tapbuild-proof/tapbuild-proof/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/safearea/SafeAreaView.kt:143:45 'fun consumeDisplayCutout(): @NonNull() WindowInsetsCompat' is deprecated. Deprecated in Java.
+2027-01-01T20:41:01.2276102Z 
+2027-01-01T20:41:01.2276158Z 
+2027-01-01T20:41:01.2293375Z [Incubating] Problems report is available at: file:///home/runner/work/tapbuild-proof/tapbuild-proof/android/build/reports/problems/problems-report.html
+2027-01-01T20:41:01.2316156Z FAILURE: Build failed with an exception.
+2027-01-01T20:41:01.2316604Z 
+2027-01-01T20:41:01.2331694Z 
+2027-01-01T20:41:01.2332286Z * What went wrong:
+2027-01-01T20:41:01.2333517Z Execution failed for task ':app:createBundleReleaseJsAndAssets'.
+2027-01-01T20:41:01.2334560Z > Process 'command 'node'' finished with non-zero exit value 1
+2027-01-01T20:41:01.2335122Z 
+2027-01-01T20:41:01.2335374Z * Try:
+2027-01-01T20:41:01.2336018Z > Run with --stacktrace option to get the stack trace.
+2027-01-01T20:41:01.2336863Z > Run with --info or --debug option to get more log output.
+2027-01-01T20:41:01.2337873Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+2027-01-01T20:41:01.2338766Z > Get more help at https://help.gradle.org.
+2027-01-01T20:41:01.2339226Z 
+2027-01-01T20:41:01.2339528Z BUILD FAILED in 4m 39s
+2027-01-01T20:41:01.2342272Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2027-01-01T20:41:01.2342819Z 
+2027-01-01T20:41:01.2343953Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2027-01-01T20:41:01.2441444Z 
+2027-01-01T20:41:01.2442645Z For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2027-01-01T20:41:01.2443801Z 138 actionable tasks: 138 executed
+2027-01-01T20:41:01.6449591Z ##[error]Process completed with exit code 1.
+2027-01-01T20:41:01.6613360Z Post job cleanup.
+2027-01-01T20:41:01.7446026Z [command]/usr/bin/git version
+2027-01-01T20:41:01.7492739Z git version 2.56.1
+2027-01-01T20:41:01.7537501Z Temporarily overriding HOME='/home/runner/work/_temp/ad746841-bb1e-4b48-b7c5-e21af2b049f8' before making global git config changes
+2027-01-01T20:41:01.7539221Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-01T20:41:01.7543417Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/tapbuild-proof/tapbuild-proof
+2027-01-01T20:41:01.7581399Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-01T20:41:01.7612537Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-01T20:41:01.7854558Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-01T20:41:01.7877975Z http.https://github.com/.extraheader
+2027-01-01T20:41:01.7888967Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-01T20:41:01.7930217Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-01T20:41:01.8183262Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-01T20:41:01.8225164Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-01T20:41:01.8651403Z Cleaning up orphan processes

@@ -1,0 +1,14 @@
+name: TapBuild comment
+description: Writes the install link of a TapBuild preview on the pull request
+author: Usama Aamir
+runs:
+  using: composite
+  steps:
+    - name: Install qrencode
+      shell: bash
+      run: sudo apt-get install -qq -y qrencode > /dev/null || echo "No QR code this time."
+    - name: Write the comment
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+      run: node "$GITHUB_ACTION_PATH/../scripts/comment.js"
