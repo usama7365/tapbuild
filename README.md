@@ -68,7 +68,9 @@ Previews are signed with your project's debug key, or with a
 GitHub Actions is free for public repositories. Private ones have free minutes each month, and after that Linux costs
 $0.006 a minute (January 2027).
 
-Expo's sample app took 11 to 13 minutes the first time and 6 minutes with a filled cache. Your main branch fills the
+The first build of Expo's sample app took 11 to 13 minutes in a public repository and 21 in a private one, where the
+free machines are half as fast. With a filled cache it took 6 minutes in the public one. A new plain React Native app
+took 4 to 6 minutes, even in a private repository. Your main branch fills the
 cache, which takes about 1.5 GB of the 10 GB that GitHub gives each repository.
 
 ## Good to know

@@ -59,7 +59,7 @@ function run({ title, cwd, file, args }) {
   const { status, error } = spawnSync(file, args, { cwd, stdio: 'inherit', env: { ...process.env, CI: '1', COREPACK_ENABLE_DOWNLOAD_PROMPT: '0' } });
   if (error) throw new Error(`${file} could not be started: ${error.message}`);
   // The group stays open after an error: the comment shows what comes after the last closed one.
-  if (status !== 0) throw new Error(`"${title}" failed.`);
+  if (status !== 0) throw Object.assign(new Error(`"${title}" failed.`), { explained: true });
   console.log('::endgroup::');
 }
 
@@ -117,7 +117,8 @@ if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.me
   try {
     main();
   } catch (error) {
-    console.log(`error: ${error.message}`);
+    // The comment picks lines with "error:". After a failed command, its own output is the better explanation.
+    console.log(error.explained ? error.message : `error: ${error.message}`);
     process.exitCode = 1;
   }
 }
