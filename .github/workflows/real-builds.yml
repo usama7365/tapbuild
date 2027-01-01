@@ -2,6 +2,7 @@ name: Real builds
 on:
   workflow_dispatch:
   push:
+    branches: ['**']
     paths: [action.yml, 'scripts/build.js', 'lib/detect.js', 'keys/**', 'test/apps/**', .github/workflows/real-builds.yml]
 permissions:
   contents: read
