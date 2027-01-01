@@ -1,0 +1,16 @@
+{
+  "name": "tapbuild",
+  "version": "0.1.0",
+  "description": "A link on every pull request that installs your React Native or Expo app on an Android phone. Runs in your own GitHub Actions, no Expo account needed.",
+  "keywords": ["react-native", "expo", "android", "github-actions", "preview", "pull-request", "apk", "eas", "ci", "mobile"],
+  "homepage": "https://github.com/usama7365/tapbuild#readme",
+  "bugs": "https://github.com/usama7365/tapbuild/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/usama7365/tapbuild.git" },
+  "license": "MIT",
+  "author": "Usama Aamir",
+  "type": "module",
+  "bin": { "tapbuild": "bin/tapbuild.js" },
+  "files": ["bin", "lib"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" }
+}
