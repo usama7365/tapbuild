@@ -1,8 +1,14 @@
 # TapBuild
 
+[![CI](https://github.com/usama7365/tapbuild/actions/workflows/ci.yml/badge.svg)](https://github.com/usama7365/tapbuild/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/tapbuild)](https://www.npmjs.com/package/tapbuild)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-2088ff)](https://github.com/marketplace/actions/tapbuild-android-previews)
+![No dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![MIT](https://img.shields.io/badge/license-MIT-lightgrey)](https://github.com/usama7365/tapbuild/blob/main/LICENSE)
+
 **Every pull request of your React Native or Expo app gets a link that installs it on an Android phone.**
 
-![The comment that TapBuild writes on a pull request](https://raw.githubusercontent.com/usama7365/tapbuild/main/docs/comment.png)
+![Three steps: npx tapbuild init adds two workflow files, a pull request gets a comment with an install link, QR code and app size, and a failed build gets a comment with the lines that explain the error](https://raw.githubusercontent.com/usama7365/tapbuild/main/docs/demo.gif)
 
 It builds in your own GitHub Actions. There is no server, no Expo account, and nothing to pay us for.
 
