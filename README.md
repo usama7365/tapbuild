@@ -2,7 +2,7 @@
 
 **Every pull request of your React Native or Expo app gets a link that installs it on an Android phone.**
 
-![The comment that TapBuild writes on a pull request](docs/comment.png)
+![The comment that TapBuild writes on a pull request](https://raw.githubusercontent.com/usama7365/tapbuild/main/docs/comment.png)
 
 It builds in your own GitHub Actions. There is no server, no Expo account, and nothing to pay us for.
 
@@ -70,9 +70,13 @@ Previews are signed with your project's debug key, or with a
 GitHub Actions is free for public repositories. Private ones have free minutes each month, and after that Linux costs
 $0.006 a minute (January 2027).
 
-The first build of Expo's sample app took 11 to 13 minutes in a public repository and 21 in a private one, where the
-free machines are half as fast. With a filled cache it took 6 minutes in the public one. A new plain React Native app
-took 4 to 6 minutes, even in a private repository. Your main branch fills the
+| | First build | With a filled cache |
+| --- | --- | --- |
+| Expo's sample app, public repository | 11 to 13 min | 6 min |
+| Expo's sample app, private repository | 21 to 25 min | 10 to 13 min |
+| New React Native app, private repository | 5 to 7 min | |
+
+GitHub's free machines are smaller for private repositories. Your main branch fills the
 cache, which takes about 1.5 GB of the 10 GB that GitHub gives each repository.
 
 ## Good to know
