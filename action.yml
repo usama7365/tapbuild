@@ -1,4 +1,4 @@
-name: TapBuild
+name: TapBuild Android previews
 description: Builds an installable APK of a React Native or Expo app for every pull request
 author: Usama Aamir
 branding:
