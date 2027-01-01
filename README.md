@@ -83,6 +83,8 @@ cache, which takes about 1.5 GB of the 10 GB that GitHub gives each repository.
   remove the store version first.
 - Apps that need a secret to build cannot be previewed.
 - The link works for 7 days.
+- To make room for large apps, the action deletes .NET, Swift, Haskell, Julia and CodeQL from GitHub's machine before it
+  builds. If you need one of them, do that in another job. On your own runners it deletes nothing.
 - GitHub builds your pull request merged into the main branch. If there are conflicts, there is no build.
 
 ## Or use something else
