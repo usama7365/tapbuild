@@ -11,6 +11,6 @@
   "type": "module",
   "bin": { "tapbuild": "bin/tapbuild.js" },
   "files": ["bin", "lib"],
-  "scripts": { "test": "node --test test/*.test.js" },
+  "scripts": { "test": "node --test" },
   "engines": { "node": ">=20" }
 }
