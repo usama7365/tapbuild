@@ -1,0 +1,71 @@
+name: TapBuild
+description: Builds an installable APK of a React Native or Expo app for every pull request
+author: Usama Aamir
+branding:
+  icon: smartphone
+  color: green
+inputs:
+  path:
+    description: Folder of the app, if it is not the top folder
+    default: .
+  variant:
+    description: Android build variant, for example stagingRelease
+    default: release
+  architecture:
+    description: Processor type. Phones use arm64-v8a, emulators on most computers x86_64
+    default: arm64-v8a
+  node-version:
+    description: Node.js version
+    default: '24'
+  java-version:
+    description: Java version
+    default: '17'
+outputs:
+  apk:
+    description: Path of the APK
+    value: ${{ steps.build.outputs.apk }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version: ${{ inputs.node-version }}
+        package-manager-cache: false
+    - uses: actions/setup-java@v6
+      with:
+        distribution: temurin
+        java-version: ${{ inputs.java-version }}
+    - id: cache
+      uses: actions/cache/restore@v6
+      with:
+        path: |
+          ~/.gradle/caches
+          ~/.gradle/wrapper
+        key: tapbuild-${{ runner.os }}-${{ inputs.architecture }}-${{ hashFiles('**/package-lock.json', '**/yarn.lock', '**/pnpm-lock.yaml', '**/bun.lock', '**/bun.lockb', '**/gradle-wrapper.properties') }}
+        restore-keys: tapbuild-${{ runner.os }}-${{ inputs.architecture }}-
+    - id: build
+      shell: bash
+      env:
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_VARIANT: ${{ inputs.variant }}
+        INPUT_ARCHITECTURE: ${{ inputs.architecture }}
+        BUILD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      run: node "$GITHUB_ACTION_PATH/scripts/build.js"
+    # Pull requests read this cache but never write one: it is large, and GitHub keeps 10 GB per repository.
+    - if: github.ref_name == github.event.repository.default_branch && github.event_name != 'pull_request' && steps.cache.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v6
+      with:
+        path: |
+          ~/.gradle/caches
+          ~/.gradle/wrapper
+        key: ${{ steps.cache.outputs.cache-primary-key }}
+    - uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.build.outputs.apk }}
+        archive: false
+        retention-days: 7
+    - uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.build.outputs.report }}
+        archive: false
+        retention-days: 90
